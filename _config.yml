@@ -18,6 +18,9 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github-square"
       url: https://github.com/75033us
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: https://www.linkedin.com/in/xinzweb
 
 # Footer Links
 footer_links:
@@ -63,7 +66,6 @@ tag_archive_path: "/tags/#"
 
 # Front Matter Defaults
 defaults:
-  defaults:
   - scope:
       path: "_posts"
       type: posts
@@ -71,4 +73,11 @@ defaults:
       layout: post
       comments: false
       share: false
+  # ccxp posts live in _posts/ccxp/ and share these defaults
+  - scope:
+      path: "_posts/ccxp"
+      type: posts
+    values:
+      categories: [ccxp]
+      image: /assets/images/ccxp-share.png
 
